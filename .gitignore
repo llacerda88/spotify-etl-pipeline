@@ -1,0 +1,3 @@
+# Ignore AWS credentials and local virtual environments
+.aws/
+src/.venv/
